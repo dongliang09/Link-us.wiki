@@ -14,3 +14,8 @@
 - Logged in users can post comments on posts.
 - Logged in users can edit and delete their own comments.
 - All users can view the comments on a post
+
+### 4. Education
+- Logged in users can post education.
+- Logged in users can edit and delete their own education.
+- All users can view the education on a user

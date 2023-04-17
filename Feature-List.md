@@ -8,26 +8,12 @@ Clicking each spot, it will redirect us to see/read the detail of single spot.
 - Logged in users are directed to their home feed where posts made by other users are shown.
 - Logged out users are directed to a splash page asking them to login again.
 
-### CRUD single spot
+### 2. Posts
+- Logged in users can submit posts with pictures.
+- Logged in users can edit and delete their own posts.
+- All users can view other users' posts.
 
-If you are logged in, you can create spot on the top right corner, which will open a form of all the necessary information for single spot.
-
-Open Profile button, and click mange spots, you will see all the list of spots you created.
-
-There are options for update and delete. 
-
-Update will open another form, with all the information you filled out previously. You can update most of the information except URL at the moment.
-
-Delete will remove your spot.
-
-### CRD review/rating
-
-you can view spot's rating on the landing page.
-
-You can view rating on spot detail page.
-
-Review is also listed on the spot detail page.
-
-If you are not owner of the spot and you have not reviewed, you can post your review and rating.
-
-You are allowed to remove your own review on spot detail page.
+### 3. Comments
+- Logged in users can post comments on posts.
+- Logged in users can edit and delete their own comments.
+- All users can view the comments on a post

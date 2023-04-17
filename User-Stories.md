@@ -98,4 +98,33 @@
     * I can click "Delete" to permanently delete a comment I have posted.
       * So that when I realize I don't want the comment, I can easily remove it.
 
+## Education
+
+### Create Education
+
+* As a logged in user, I want to be able to create new education.
+  * When I'm on the `/user/:userId` page:
+    * I can write and submit a new education.
+      * So that I can share my education.
+
+### Viewing Education
+
+* As a logged in user, I want to be able to view my education.
+  * When I'm on the `/user/:userId` page:
+    * I can view education I made.
+      * So that I can read and interact with my education.
+
+### Updating Education
+
+* As a logged in user, I want to be able to edit my education by clicking edit icon.
+  * When I'm on the `/user/:userId` pages:
+    * I can click "Edit" icon to make permanent changes to education I have created.
+      * So that I can fix any errors I make in my education.
+
+### Deleting Education
+
+* As a logged in user, I want to be able to delete my education by clicking a Delete button.
+  * When I'm on the `/user/:userId` pages:
+    * I can click "Delete" to permanently delete a education I have posted.
+      * So that when I realize I don't want the education, I can easily remove it.
 

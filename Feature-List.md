@@ -1,6 +1,3 @@
-On the home page, we will see/read all the spots.
-Clicking each spot, it will redirect us to see/read the detail of single spot.
-
 ### 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site.

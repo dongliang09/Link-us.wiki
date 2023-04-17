@@ -59,12 +59,43 @@
 * As a logged in user, I want to be able to edit my post by clicking edit icon.
   * When I'm on the `/feed` pages:
     * I can click "Edit" icon to make permanent changes to post I have created.
-      * So that I can fix any errors I make in my task.
+      * So that I can fix any errors I make in my post.
 
 ### Deleting Post
 
 * As a logged in user, I want to be able to delete my post by clicking a Delete button.
   * When I'm on the `/feed` pages:
-    * I can click "Delete" to permanently delete a task I have posted.
-      * So that when I realize I don't need to keep track of the task, I can easily remove it.
+    * I can click "Delete" to permanently delete a post I have posted.
+      * So that when I realize I don't want the post, I can easily remove it.
+
+## Comments
+
+### Create Comments
+
+* As a logged in user, I want to be able to create new comment for post.
+  * When I'm on the `/feed` page:
+    * I can write and submit a new comment.
+      * So that I can share my reaction to the post.
+
+### Viewing Comments
+
+* As a logged in user, I want to be able to view my comment under the post.
+  * When I'm on the `/feed` page:
+    * I can view comment I made.
+      * So that I can read and interact with my comment.
+
+### Updating Comments
+
+* As a logged in user, I want to be able to edit my comment by clicking edit icon.
+  * When I'm on the `/feed` pages:
+    * I can click "Edit" icon to make permanent changes to comment I have created.
+      * So that I can fix any errors I make in my comment.
+
+### Deleting Comments
+
+* As a logged in user, I want to be able to delete my comment by clicking a Delete button.
+  * When I'm on the `/feed` pages:
+    * I can click "Delete" to permanently delete a comment I have posted.
+      * So that when I realize I don't want the comment, I can easily remove it.
+
 

@@ -23,11 +23,11 @@
 ### Future Feature
 
 ### Following
-Logged in users can follow and unfollow other users.
-Logged in users can view their followers and who they follow.
+- Logged in users can follow and unfollow other users.
+- Logged in users can view their followers and who they follow.
 
 ### Likes
-Logged in users can like and unlike posts
+- Logged in users can like and unlike posts
 
 ### Search
-Logged in users can search other user's profiles and view them.
+- Logged in users can search other user's profiles and view them.

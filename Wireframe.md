@@ -7,3 +7,12 @@
 
 ## Login in Page
 ![image](https://user-images.githubusercontent.com/67977179/232690712-6b98c0be-ab3d-49cb-b518-38d703bed246.png)
+
+## Feed Page
+![image](https://user-images.githubusercontent.com/67977179/232691193-3b7b53b1-e458-48d0-81a4-6268e5f921c2.png)
+
+## Profile Page
+![image](https://user-images.githubusercontent.com/67977179/232690850-dc9f23f5-01ef-4480-9409-fe26c5be3ad0.png)
+
+## Profile Dropdown 
+![image](https://user-images.githubusercontent.com/67977179/232691025-4091d32d-1551-4eb7-a29c-c7b6fd6dced4.png)

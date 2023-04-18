@@ -11,6 +11,9 @@
 ## Feed Page
 ![image](https://user-images.githubusercontent.com/67977179/232691193-3b7b53b1-e458-48d0-81a4-6268e5f921c2.png)
 
+## Comment under the post
+![image](https://user-images.githubusercontent.com/67977179/232691978-4a4b4327-6dea-4d42-9c29-26452ef856f9.png)
+
 ## Profile Page
 ![image](https://user-images.githubusercontent.com/67977179/232690850-dc9f23f5-01ef-4480-9409-fe26c5be3ad0.png)
 

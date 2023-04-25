@@ -1,9 +1,14 @@
+
+![image](https://user-images.githubusercontent.com/67977179/234344986-7453832e-e6e3-46a4-a7a1-c1ccfa94a514.png)
+
+
 ## `users`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
+| firstName   | string    | not null,                 |
+| lastName    | string    | not null,                 |
 | email       | string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 
